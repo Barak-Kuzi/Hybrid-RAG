@@ -1,0 +1,21 @@
+# Python virtual environment
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+share/
+pyvenv.cfg
+bm25_index/
+
+# Local database folders (like the one you defined for ChromaDB)
+.chroma/
+
+# Python bytecode and cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environment variables (to keep your API keys safe)
+.env
